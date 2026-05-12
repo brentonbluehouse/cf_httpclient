@@ -261,7 +261,7 @@ cf_httpclient requires Apache HttpClient 4.5.14. **A one-time server-level JAR u
 <cf_httpclient 
     url="https://secure.example.com/api"
     method="get"
-    ssl="y"
+    ssl="5"
     out="response">
 ```
 
