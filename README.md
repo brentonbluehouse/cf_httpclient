@@ -345,7 +345,7 @@ All 56 parameters, output variables, and behaviors remain identical.
 | `proxyport` | Proxy server port |
 | `proxyuser` | Proxy username |
 | `proxypass` | Proxy password |
-| `ssl` | Enable SSL/TLS: Set protocol (0-5). Default: 0 (SSL3/TLS1). Only used if URL starts with https://. 0 - SSL3 and TLS11 - SSL22 - SSL33 - TLS14 - TLS1.15 - TLS1.2 |
+| `ssl` | Enable SSL/TLS: Set protocol (0-5). Only used if URL starts with https://. Default is 0 (SSL3 & TLS1); 1 (SSL2); 2 (SSL3); 3 (TLS1); 4 (TLS1.1); 5 (TLS1.2). |
 | `charset` | Character encoding (default: UTF-8) |
 
 ...and 37 more parameters. See [Programmer's Reference](docs/Programmer's%20Reference%20-%20cf_httpclient.md) for complete list.
